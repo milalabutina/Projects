@@ -1,0 +1,4 @@
+train_files = {"daily_no_noise": "art_daily_no_noise.csv","square_wave": "art_daily_perfect_square_wave.csv","small_noise": "art_daily_small_noise.csv","noisy": "art_noisy.csv","flatline": "art_flatline.csv"}
+test_files = {"daily_flatmiddle": "art_daily_flatmiddle.csv", "daily_jumpsdown": "art_daily_jumpsdown.csv", "daily_jumpsup": "art_daily_jumpsup.csv", "daily_nojump": "art_daily_nojump.csv", "increase_spike_density": "art_increase_spike_density.csv", "load_balancer_spikes":"art_load_balancer_spikes.csv"}
+tr_files = {"art_daily_small_noise.csv", "art_daily_no_noise.csv", "art_daily_perfect_square_wave.csv",  "art_noisy.csv", "art_noisy.csv", "art_flatline.csv"}
+ts_files = {"art_daily_flatmiddle.csv",  "art_daily_jumpsdown.csv", "art_daily_jumpsup.csv",  "art_daily_nojump.csv", "art_increase_spike_density.csv", "art_load_balancer_spikes.csv"}
